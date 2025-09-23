@@ -39,22 +39,19 @@ could be transposed to a `.md` file.
 
 #### Discussion Post #2
 
-<blockquote>
+!!! abstract
 
-PLACEHOLDER - Scenarios go inside block quotes.
-
-</blockquote>
+    PLACEHOLDER - Scenarios go inside abstract [admonitions](https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types).
 
 1. PLACEHOLDER - Questions will be in ordered lists.
 
 2. PLACEHOLDER - Questions will be in ordered lists.
 
-<div class="warning">
-Submit your input by following the link below:
+!!! notes
 
-The discussion posts are done in Discord threads. Click the 'Threads' icon on the top right and search for the discussion post.
+    Submit your input by following the link below:
 
-</div>
+    The discussion posts are done in Discord threads. Click the 'Threads' icon on the top right and search for the discussion post.
 
 - [Link to Discussion Posts](https://discord.com/channels/611027490848374811/1098309490681598072)
 
