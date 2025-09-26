@@ -1,7 +1,10 @@
-# THIS IS A TEMPLATE DOCUMENT
+This template outlines the structure for a unit's lab page.
 
-(However, these are not hard fast templates, as long as the style is maintained
-there is a degree of freedom.)
+However, these are not hard fast templates, as long as the style is maintained
+there is a degree of freedom.
+
+```markdown
+# Unit <N> Lab
 
 !!! note
 
@@ -10,11 +13,11 @@ there is a degree of freedom.)
 
 ### Resources / Important Links
 
-[Link Template](example.org)
+- [Link Template](example.org)
 
-[Link Template](example.org)
+- [Link Template](example.org)
 
-[Link Template](example.org)
+- [Link Template](example.org)
 
 ### Required Materials
 
@@ -25,9 +28,11 @@ there is a degree of freedom.)
 #### Downloads
 
 The lab has been provided for convenience below:
-
-- <a href="./assets/downloads/u/u_lab.pdf" target="_blank" download>📥 u_lab(`.pdf`)</a>
-- <a href="./assets/downloads/u/u_lab.docx" target="_blank" download>📥 u_lab(`.docx`)</a>
+<!-- Change to whatever downloads are currently available. -->
+- <a href="../../assets/downloads/u/u_lab.md" target="_blank" download>📥 u_lab(`.md`)</a>
+- <a href="../../assets/downloads/u/u_lab.txt" target="_blank" download>📥 u_lab(`.txt`)</a>
+- <a href="../../assets/downloads/u/u_lab.docx" target="_blank" download>📥 u_lab(`.docx`)</a>
+- <a href="../../assets/downloads/u/u_lab.pdf" target="_blank" download>📥 u_lab(`.pdf`)</a>
 
 ## Pre-Lab Warm-Up
 
@@ -57,3 +62,4 @@ etc..
 
     If you are unable to finish the lab in the ProLUG lab environment we ask you `reboot`
     the machine from the command line so that other students will have the intended environment.
+```
