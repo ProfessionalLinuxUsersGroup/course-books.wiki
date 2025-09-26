@@ -1,4 +1,6 @@
-# THIS IS A TEMPLATE DOCUMENT
+This template outlines the structure for a unit's intro page.
+```markdown
+# Unit <N>: <UNIT TITLE>
 
 ## Overview
 
@@ -27,3 +29,4 @@ Term 1
 Term 2
 
 etc..
+```
