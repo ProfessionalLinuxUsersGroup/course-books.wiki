@@ -1,3 +1,11 @@
+This template outlines the structure for a unit's lab page.
+
+However, these are not hard fast templates, as long as the style is maintained there is a degree of freedom.
+
+Be sure to change `<N>` to the unit number, as well as the `src="..."` and `title="..."` in the `<iframe>` element, which will contain the link to the recording for that particular unit. If no recording is available yet, simply comment out that element and we can add it when it becomes available.
+```markdown
+# Unit <N> Worksheet
+
 ## Instructions
 
 Fill out the worksheet as you progress through the lab and discussions.
@@ -15,10 +23,12 @@ The worksheet has been provided below. The document(s) can be transposed to
 the desired format so long as the content is preserved. For example, the `.txt`
 could be transposed to a `.md` file.
 
+<!-- Change to whatever downloads are currently available. -->
+- <a href="./assets/downloads/u/u_worksheet.md" target="_blank" download>📥 u_worksheet(`.md`)</a>
 - <a href="./assets/downloads/u/u_worksheet.txt" target="_blank" download>📥 u_worksheet(`.txt`)</a>
 - <a href="./assets/downloads/u/u_worksheet.docx" target="_blank" download>📥 u_worksheet(`.docx`)</a>
 
-### Unit N Recording
+### Unit <N> Recording
 
 <iframe
     style="width: 100%; height: 100%; border: none;
@@ -79,3 +89,4 @@ PLACEHOLDER:
 1. What questions do you still have about this week?
 
 2. PLACEHOLDER: Second question from the worksheet.
+```
