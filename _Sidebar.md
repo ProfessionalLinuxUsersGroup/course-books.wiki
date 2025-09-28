@@ -5,4 +5,5 @@
 ## Templates/Reference Pages
 ### [Intro Reference Page](https://github.com/ProfessionalLinuxUsersGroup/course-books/wiki/Intro-Reference-Page)
 ### [Worksheet Reference Page](https://github.com/ProfessionalLinuxUsersGroup/course-books/wiki/Worksheet-Reference-Page)
-### [Lab Reference Page](https://github.com/ProfessionalLinuxUsersGroup/course-books/wiki/Unit-Lab-Reference-Page)
+### [Lab Reference Page](https://github.com/ProfessionalLinuxUsersGroup/course-books/wiki/Lab-Reference-Page)
+### [Bonus Reference Page](https://github.com/ProfessionalLinuxUsersGroup/course-books/wiki/Bonus-Reference-Page)
