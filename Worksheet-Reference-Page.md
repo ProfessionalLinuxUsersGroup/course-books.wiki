@@ -59,11 +59,10 @@ could be transposed to a `.md` file.
 
 !!! notes
 
-    Submit your input by following the link below:
+    Submit your input by following the link below. The discussion posts are done in Discord Forums.
 
-    The discussion posts are done in Discord threads. Click the 'Threads' icon on the top right and search for the discussion post.
+    - [Link to Discussion Posts](https://discord.com/channels/611027490848374811/1365776270800977962)
 
-- [Link to Discussion Posts](https://discord.com/channels/611027490848374811/1098309490681598072)
 
 ## Definitions
 
