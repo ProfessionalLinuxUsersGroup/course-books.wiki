@@ -29,10 +29,10 @@ there is a degree of freedom.
 
 The lab has been provided for convenience below:
 <!-- Change to whatever downloads are currently available. -->
-- <a href="../../assets/downloads/u/u_lab.md" target="_blank" download>📥 u_lab(`.md`)</a>
-- <a href="../../assets/downloads/u/u_lab.txt" target="_blank" download>📥 u_lab(`.txt`)</a>
-- <a href="../../assets/downloads/u/u_lab.docx" target="_blank" download>📥 u_lab(`.docx`)</a>
-- <a href="../../assets/downloads/u/u_lab.pdf" target="_blank" download>📥 u_lab(`.pdf`)</a>
+- <a href="../../assets/BOOK/downloads/uN/uN_lab.md.txt" target="_blank" download="uN_lab.md">📥 u_lab(`.md`)</a>
+- <a href="../../assets/BOOK/downloads/uN/uN_lab.txt" target="_blank" download>📥 u_lab(`.txt`)</a>
+- <a href="../../assets/BOOK/downloads/uN/uN_lab.docx" target="_blank" download>📥 u_lab(`.docx`)</a>
+- <a href="../../assets/BOOK/downloads/uN/uN_lab.pdf" target="_blank" download>📥 u_lab(`.pdf`)</a>
 
 ## Pre-Lab Warm-Up
 
