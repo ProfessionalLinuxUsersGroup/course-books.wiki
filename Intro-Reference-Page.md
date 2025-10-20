@@ -1,6 +1,7 @@
 This template outlines the structure for a unit's intro page.
 ```markdown
-# Unit <N>: <UNIT TITLE>
+# Unit <N>
+## <UNIT_TITLE>
 
 ## Overview
 
@@ -20,7 +21,7 @@ etc..
 2.
 3.
 
-## Key terms and Definitions
+## Key Terms and Definitions
 
 (Any important terms relating to the unit)
 
