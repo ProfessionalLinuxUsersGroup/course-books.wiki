@@ -1,3 +1,10 @@
+This template outlines the structure for a unit's lab page.
+
+However, these are not hard fast templates, as long as the style is maintained there is a degree of freedom.
+
+Be sure to change <N> to the unit number, as well as the src="..." and title="..." in the <iframe> element, which will contain the link to the recording for that particular unit. If no recording is available yet, simply comment out that element and we can add it when it becomes available.
+
+```markdown
 # Unit <N> Worksheet
 
 ## Instructions
@@ -82,3 +89,4 @@ PLACEHOLDER:
 1. What questions do you still have about this week?
 
 2. PLACEHOLDER: Second question from the worksheet.
+```
