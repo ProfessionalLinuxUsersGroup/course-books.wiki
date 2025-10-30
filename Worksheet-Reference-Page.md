@@ -1,9 +1,3 @@
-This template outlines the structure for a unit's lab page.
-
-However, these are not hard fast templates, as long as the style is maintained there is a degree of freedom.
-
-Be sure to change `<N>` to the unit number, as well as the `src="..."` and `title="..."` in the `<iframe>` element, which will contain the link to the recording for that particular unit. If no recording is available yet, simply comment out that element and we can add it when it becomes available.
-```markdown
 # Unit <N> Worksheet
 
 ## Instructions
@@ -24,9 +18,9 @@ the desired format so long as the content is preserved. For example, the `.txt`
 could be transposed to a `.md` file.
 
 <!-- Change to whatever downloads are currently available. -->
-- <a href="../../assets/BOOK/downloads/uN/uN_worksheet.md.txt" target="_blank" download="uN_worksheet.md">📥 u_worksheet(`.md`)</a>
-- <a href="../../assets/BOOK/downloads/uN/u_Nworksheet.txt" target="_blank" download>📥 u_worksheet(`.txt`)</a>
-- <a href="../../assets/BOOK/downloads/uN/uN_worksheet.docx" target="_blank" download>📥 u_worksheet(`.docx`)</a>
+- <a href="../../assets/BOOK/downloads/uN/uN_worksheet.md.txt" target="_blank" download="uN_worksheet.md">:material-download: uN_worksheet.md</a>
+- <a href="../../assets/BOOK/downloads/uN/uN_worksheet.txt" target="_blank" download>:material-download: uN_worksheet.txt</a>
+- <a href="../../assets/BOOK/downloads/uN/uN_worksheet.docx" target="_blank" download>:material-download: uN_worksheet.docx</a>
 
 ### Unit <N> Recording
 
@@ -88,4 +82,3 @@ PLACEHOLDER:
 1. What questions do you still have about this week?
 
 2. PLACEHOLDER: Second question from the worksheet.
-```
